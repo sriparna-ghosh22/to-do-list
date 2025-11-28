@@ -1,0 +1,56 @@
+ body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+  padding: 20px;
+}
+ .todoContainer{
+   max-width: 500px;
+  margin: auto;
+  background: #fff;
+  padding: 20px;
+  border-radius: 8px;
+}
+.todoTextBox{
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+
+}
+#todoText{
+    flex: 1 0 0 ;
+}
+.each_todos input:checked ~ label{
+    text-decoration: line-through;
+}
+.each_todos{
+    padding: 5px 10px;
+    background-color: #f2f2f2;
+    border-bottom: 1px solid #ddd;
+}
+ button {
+  padding: 10px 15px;
+  cursor: pointer;
+  background-color: #007bff;
+  border: none;
+  color: white;
+  border-radius: 4px;
+}
+ .each_todos {
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.each_todos small {
+  display: block;
+  font-size: 12px;
+  color: #888;
+}
+button.edit {
+  margin-left: 10px;
+  background-color: #666254;
+}
+button.delete {
+  background-color: #dc3545;
+  color: white;
+}
